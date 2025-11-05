@@ -1,0 +1,145 @@
+/* === ESTILO GENERAL === */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #2fd700;
+    color: white;
+    text-align: center;
+    padding: 1rem 0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+/* === ANIMACIONES DE TÍTULOS === */
+.titulo-animado {
+    animation: aparecer 2s ease-in-out;
+}
+
+.subtitulo-animado {
+    animation: girarTexto 3s infinite ease-in-out;
+}
+
+/* === BOTONES CON ANIMACIÓN === */
+.boton-link {
+    display: inline-block;
+    background-color: #2fd700;
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    margin: 10px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.boton-link:hover {
+    background-color: #28b000;
+    transform: scale(1.1);
+}
+
+/* === TABLA DE PRODUCTOS === */
+.table-section {
+    text-align: center;
+}
+
+.tabla-productos {
+    width: 90%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.tabla-productos th {
+    background-color: #2fd700;
+    color: white;
+    padding: 10px;
+}
+
+.tabla-productos td {
+    padding: 10px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+.tabla-productos tr:hover {
+    background-color: #f0f9e8;
+    transform: scale(1.01);
+}
+
+/* === EMPLEADOS === */
+.empleados {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.empleado {
+    text-align: center;
+    transition: transform 0.4s;
+}
+
+.empleado img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    transition: transform 0.5s, box-shadow 0.5s;
+}
+
+.empleado:hover img {
+    transform: scale(1.2) rotate(5deg);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+}
+
+/* === DESCRIPCIÓN Y CUADROS === */
+.descripcion {
+    background-color: white;
+    border-radius: 8px;
+    padding: 20px;
+    width: 80%;
+    margin: 20px auto;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.4s, background-color 0.4s;
+}
+
+.descripcion:hover {
+    transform: scale(1.05);
+    background-color: #e8f5e9;
+}
+
+/* === ANIMACIONES === */
+@keyframes aparecer {
+    0% {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes girarTexto {
+    0% { transform: rotate(0deg); }
+    25% { transform: rotate(3deg) translateY(-5px); }
+    50% { transform: rotate(-3deg) translateY(5px); }
+    75% { transform: rotate(2deg); }
+    100% { transform: rotate(0deg); }
+}
+
+/* === FOOTER === */
+footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+    margin-top: 40px;
+}
